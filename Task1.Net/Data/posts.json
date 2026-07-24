@@ -1,0 +1,23 @@
+[
+  {
+    "Id": 1,
+    "Title": "Traveling to the Mountains",
+    "Content": "A trip to the mountains offers fresh air, and a chance to relax away from the busy city life.",
+    "CreatedAt": "2026-07-23T22:02:24.6474943Z",
+    "UpdatedAt": "2026-07-23T22:15:47.6851768Z"
+  },
+  {
+    "Id": 2,
+    "Title": "Benefits of Exercise",
+    "Content": "improves mental health, and reduces the risk of many chronic diseases.",
+    "CreatedAt": "2026-07-23T22:03:58.3184848Z",
+    "UpdatedAt": "2026-07-23T22:03:58.3184853Z"
+  },
+  {
+    "Id": 3,
+    "Title": "The Importance of Reading",
+    "Content": "Reading every day improves knowledge and critical thinking.",
+    "CreatedAt": "2026-07-23T22:19:42.6896399Z",
+    "UpdatedAt": "2026-07-23T22:25:33.973984Z"
+  }
+]
